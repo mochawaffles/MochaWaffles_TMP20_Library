@@ -1,0 +1,4 @@
+mw_tmp20    KEYWORD1
+read_tmp20  KEYWORD2
+c_to_f  KEYWORD2
+read_tmp20_averaged KEYWORD2
